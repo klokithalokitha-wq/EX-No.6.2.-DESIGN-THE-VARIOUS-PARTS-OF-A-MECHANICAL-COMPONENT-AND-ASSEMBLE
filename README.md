@@ -45,10 +45,12 @@ We follow the same steps for aligning the components onto their respective      
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
 ## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+<img width="1911" height="977" alt="Screenshot 2026-11-30 213812" src="https://github.com/user-attachments/assets/372d268d-b18c-4f98-9ece-32aaac2937b6" />
+
 
 ## OUTPUT:
-<img width="1012" height="712" alt="Screenshot 2026-11-24 142409" src="https://github.com/user-attachments/assets/acc295c7-6406-465b-bc53-9c5d63674ae3" />
+<img width="1917" height="973" alt="Screenshot 2026-11-30 214004" src="https://github.com/user-attachments/assets/722da572-370d-40a7-ac08-5368d72d797c" />
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
